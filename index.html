@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divisas</title>
+</head>
+<body>
+  <h1>Divisas.com</h1>
+
+  <form id="formDivisas">
+    <input type="number" id="cantidad" placeholder="Cantidad en Pesos" required>
+
+    <select id="monedaDestino">
+      <option value="usd">Dólares (🇺🇸)</option>
+      <option value="eur">Euros (🇪🇺)</option>
+      <option value="jpy">Yenes (🇯🇵)</option>
+      <option value="gbp">Libras (🇬🇧)</option>
+    </select>
+
+    <input id="convertirBtn" type="submit" value="Convertir">
+  </form>
+
+  <h2>Resultado</h2>
+  <div id="resultado"></div>
+
+  <script src="divisas.js"></script>
+</body>
+</html>
